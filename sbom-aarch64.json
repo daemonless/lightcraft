@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T02:58:12Z",
+  "generated": "2026-12-14T03:35:21Z",
   "image": "lightcraft",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.22.0",
+      "app_version": "0.23.0",
       "arch": "aarch64",
-      "generated": "2026-12-11T02:57:14Z",
+      "generated": "2026-12-14T03:34:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
